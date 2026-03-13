@@ -70,6 +70,8 @@ esc +ndd ==  number of lines delete
 esc +dw ===word delete
 esc:set number ===number will be reflicet
 esc:set nonumber  ====number will be remove
+esc+iq ==save and quitthe vim file and came back to git bash
+esc +q ==witout saving the file and quit back to git bash
 ==============================
 AWS
 
